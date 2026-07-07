@@ -1,5 +1,3 @@
-# springbootA553D
-ji基于springboot家教服务平台系统
 ## 源码问题查看主页咨询
 
 ### 一、关键词
